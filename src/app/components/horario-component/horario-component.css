@@ -1,0 +1,255 @@
+:host {
+    display: block;
+    flex: 1;
+    padding: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f8f9fa;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+#cajaPrincipal {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto; 
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+.turno-info {
+    background: linear-gradient(135deg, #6667AB 0%, #BD3356 100%);
+    color: white;
+    padding: 20px;
+    margin: 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.turno-info p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.turno-info .tipo-turno {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.turno-info .tipo-turno::before {
+    content: "🕐";
+    font-size: 20px;
+}
+
+
+.tarea-section {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tarea-section p:first-child {
+      color: #6667AB;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.tarea-actual {
+    flex: 1;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarea-actual p {
+    margin: 12px 0;
+    color: #555;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.tarea-actual p:first-child {
+    color: #BD3356;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.tarea-actual p::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: #6667AB;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+
+.tarea-actual button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(51, 189, 155, 0.3);
+}
+
+.tarea-actual button:active {
+    transform: translateY(0);
+}
+
+
+.tarea-actual:empty::before {
+    content: "No hay tareas asignadas actualmente";
+    color: #6c757d;
+    font-style: italic;
+    text-align: center;
+    display: block;
+    padding: 20px;
+}
+
+.botones-tarea {
+    justify-content: center;
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+/* Botón Finalizar Tarea */
+.btn-finalizar {
+    background: linear-gradient(135deg, #33BD9B 0%, #2AA384 100%);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex: 1;
+    min-width: 140px;
+    max-width: 200px;
+}
+
+.btn-finalizar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(51, 189, 155, 0.4);
+}
+
+/* Botón Necesito Ayuda */
+.btn-ayuda {
+    background: linear-gradient(135deg, #BD3356 0%, #A32B4A 100%);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex: 1;
+    min-width: 140px;
+    max-width: 200px;
+}
+
+.btn-ayuda:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(189, 51, 86, 0.4);
+}
+
+/* Botón Necesito Refuerzos */
+.btn-refuerzos {
+    background: linear-gradient(135deg, #6667AB 0%, #5A5B9A 100%);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex: 1;
+    min-width: 140px;
+    max-width: 200px;
+}
+
+.btn-refuerzos:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 103, 171, 0.4);
+}
+
+/* Estados de botones */
+.tarea-actual button:active {
+    transform: translateY(0);
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    :host {
+        padding: 1rem;
+    }
+    
+    #cajaPrincipal {
+        margin-top: 5rem;
+    }
+
+    .turno-info {
+        padding: 15px;
+    }
+    
+    .tarea-section {
+        padding: 20px 15px;
+    }
+    
+    .tarea-actual {
+        padding: 15px;
+        gap: 12px;
+    }
+    
+    .botones-tarea {
+        gap: 10px;
+        margin-top: 15px;
+    }
+    
+    .btn-finalizar,
+    .btn-ayuda,
+    .btn-refuerzos {
+        width: 100%;
+        max-width: none;
+        align-self: stretch;
+    }
+}
+
+.tarea-actual {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

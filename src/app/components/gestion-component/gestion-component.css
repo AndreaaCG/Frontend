@@ -1,0 +1,164 @@
+
+:host {
+    display: block;
+    flex: 1;
+    padding: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f8f9fa;
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cajaPrincipal {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 800px;
+    height: fit-content;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+
+.turno-section, .horas-extras-section {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.turno-section {
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.horas-extras-section {
+    background: #f8f9fa;
+}
+
+/* Labels y títulos */
+.turno-section label{
+    color: #33BD9B;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.horas-extras-section p {
+    color: #6667AB;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+}
+
+
+
+.form-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Selects */
+select {
+    padding: 12px 16px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: white;
+    color: #555;
+    transition: all 0.3s ease;
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+}
+
+select:focus {
+    outline: none;
+    border-color: #6667AB;
+    box-shadow: 0 0 0 3px rgba(102, 103, 171, 0.1);
+}
+
+/* Botones */
+.btn-cambio-turno, .btn-horas-extras {
+    background: linear-gradient(135deg, #33BD9B 0%, #b4aa18 100%);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 160px;
+}
+
+.btn-horas-extras {
+    background: linear-gradient(135deg, #6667AB 0%, #7b2d92 100%);
+}
+
+.btn-cambio-turno:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(32, 148, 119, 0.4);
+}
+
+.btn-horas-extras:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(71, 73, 189, 0.4);
+}
+
+.btn-cambio-turno:active, .btn-horas-extras:active {
+    transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    :host {
+        padding: 1rem;
+    }
+    
+    #cajaPrincipal {
+        border-radius: 15px;
+    }
+    
+    .turno-section, .horas-extras-section {
+        padding: 20px;
+        gap: 12px;
+    }
+    
+    .form-group {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+    
+    select {
+        max-width: none;
+        min-width: auto;
+        width: 100%;
+    }
+    
+    .btn-cambio-turno, .btn-horas-extras {
+        width: 100%;
+        min-width: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .turno-section, .horas-extras-section {
+        padding: 15px;
+    }
+    
+    .turno-section label, .horas-extras-section p {
+        font-size: 18px;
+        text-align: center;
+    }
+}

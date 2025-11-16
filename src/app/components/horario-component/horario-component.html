@@ -1,0 +1,36 @@
+<div id="cajaPrincipal">
+
+  @if (usuario.turno) {
+    <div class="turno-info">
+      <p class="tipo-turno">Turno: {{usuario.turno.tipo}}</p>
+      <p>Hora de inicio: {{usuario.turno.hora_inicio}}</p>
+      <p>Hora de finalizaci&oacute;n: {{usuario.turno.hora_fin}}</p>
+    </div>
+  }
+
+  <div class="tarea-section">
+    <p>TAREA ACTUAL:</p>
+
+    @if(tareaActual && tareaActual.tarea){
+      <div class="tarea-actual">
+        <p>Tarea: {{tareaActual.tarea.nombre}}</p>
+        <p>Descripcion: {{tareaActual.tarea.descripcion}}</p>
+        <p>Maquina: {{maquinaTarea?.nombre}}</p>
+        <p>Duración: {{tareaActual.tarea.duracion}}</p>
+       <div class="botones-tarea">
+          <button class="btn-finalizar" (click)="completarTarea()">Finalizar Tarea</button>
+          <button class="btn-ayuda">Necesito ayuda</button>
+          <button class="btn-refuerzos">Necesito refuerzos</button>
+       </div>
+      </div>
+    } @else if (tareaActual && !tareaActual.tarea) {
+      <div class="tarea-actual">
+        <p>⚠️ Tarea encontrada pero sin datos de tarea asociados</p>
+      </div>
+    } @else {
+      <div class="tarea-actual">
+        <p>No hay tareas asignadas actualmente</p>
+      </div>
+    }
+  </div>
+</div>

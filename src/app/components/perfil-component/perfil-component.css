@@ -1,0 +1,134 @@
+
+router-outlet {
+    display: none; 
+}
+
+:host {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f8f9fa;
+    padding: 2rem;
+    margin-left: 0; 
+}
+
+#nombrePerfil {
+    color: #BD3356;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#cajaPrincipal {
+    display: flex;
+    width: 100%;
+    max-width: 900px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#imagen {
+    flex: 0 0 300px;
+    background: linear-gradient(135deg, #6667AB 0%, #BD3356 33%, #33BD9B 66%, #BD9B33 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+#imagen img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+#info {
+    flex: 1;
+    padding: 40px;
+    background: white;
+}
+
+#info h2 {
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 3px solid #6667AB;
+    padding-bottom: 15px;
+}
+
+#info h2 p {
+    color: #6667AB;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 20px 0 8px 0;
+    font-weight: 600;
+}
+
+#info h5 {
+    color: #6667AB;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 20px 0 8px 0;
+    font-weight: 600;
+}
+
+#info p {
+    color: #555;
+    font-size: 16px;
+    margin: 0 0 10px 0;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Efectos del hover */
+#cajaPrincipal:hover {
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    :host {
+        padding: 1rem;
+    }
+    
+    /*Es importante poner esto es todas las paginas que no sean el navbar y el footer para que el navbar en responvibe no opaque la pagina en si*/
+    #cajaPrincipal {
+        margin-top: 5rem;
+        flex-direction: column;
+    }
+    
+    #imagen {
+        flex: none;
+        padding: 30px 20px;
+        width: 100%;
+    }
+    
+    #imagen img {
+        width: 150px;
+        height: 150px;
+    }
+    
+    #info {
+        padding: 30px 25px;
+    }
+    
+    #info h2 {
+        font-size: 24px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}
+

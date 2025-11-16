@@ -1,0 +1,25 @@
+<div id="cajaPrincipal">
+  <div class="turno-section">
+    <label>TURNO</label>
+    <div class="form-group">
+      <select [(ngModel)]="turnoSeleccionado">
+        <option value="1" [disabled]="turnoSeleccionado === 1">Mañana</option>
+        <option value="2" [disabled]="turnoSeleccionado === 2">Tarde</option>
+        <option value="3" [disabled]="turnoSeleccionado === 3">Noche</option>
+      </select>
+      <button class="btn-cambio-turno" (click)="cambioTurno()">Solicitar cambio de turno</button>
+    </div>
+  </div>
+
+  <div class="horas-extras-section">
+    <p>HORAS EXTRAS</p>
+    <div class="form-group">
+      <select [(ngModel)]="tiempoExtraSeleccionado">
+        <option value="30">30 Minutos</option>
+        <option value="60">1:00 Hora</option>
+        <option value="120">2:00 Horas</option>
+      </select>
+      <button class="btn-horas-extras" (click)="registroExtra()">Solicitar horas extras</button>
+    </div>
+  </div>
+</div>

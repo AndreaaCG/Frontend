@@ -1,0 +1,20 @@
+.main-content {
+  margin-left: 0;
+  transition: margin-left 0.3s ease;
+}
+
+@media (min-width: 769px) {
+  .main-content {
+    margin-left: 0;
+  }
+}
+
+.navbar.active ~ .main-content {
+  margin-left: 280px;
+}
+
+@media (max-width: 768px) {
+  .navbar.active ~ .main-content {
+    margin-left: 0;
+  }
+}

@@ -1,0 +1,118 @@
+router-outlet {
+    display: none; 
+}
+
+:host {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f8f9fa;
+    padding: 2rem;
+    margin-left: 0; 
+}
+
+#cajaPrincipal {
+    display: flex;
+    width: 100%;
+    max-width: 900px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#loginForm {
+    flex: 1;
+    padding: 40px;
+    background: white;
+}
+
+#loginForm h3 {
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 3px solid #6667AB;
+    padding-bottom: 15px;
+}
+
+#loginForm div {
+    margin-bottom: 20px;
+}
+
+#loginForm label {
+    color: #6667AB;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 20px 0 8px 0;
+    font-weight: 600;
+    display: block;
+}
+
+#loginForm input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #f0f0f0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+#loginForm input:focus {
+    border-color: #6667AB;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(102, 103, 171, 0.2);
+}
+
+#loginForm button {
+    background: linear-gradient(135deg, #6667AB 0%, #BD3356 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 10px;
+}
+
+#loginForm button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Efectos hover */
+#cajaPrincipal:hover {
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    :host {
+        padding: 1rem;
+    }
+    
+    #cajaPrincipal {
+        flex-direction: column;
+    }
+    
+    #loginForm {
+        padding: 30px 25px;
+    }
+    
+    #loginForm h3 {
+        font-size: 24px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}

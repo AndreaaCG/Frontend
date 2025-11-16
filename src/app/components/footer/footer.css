@@ -1,0 +1,139 @@
+footer {
+    background-color: #241803;
+    color: white;
+    padding: 2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.copyright {
+    flex: 1;
+    min-width: 200px;
+    text-align: left;
+}
+
+.copyright p {
+    margin: 0.25rem 0;
+    font-size: 0.9rem;
+    color: #e5d8af;
+}
+
+.copyright p:first-child {
+    font-weight: 600;
+    font-size: 1rem;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.footer-content {
+    flex: 2;
+    min-width: 300px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.footer-links {
+    display: flex;
+    gap: 4rem;
+    justify-content: flex-end;
+}
+
+.link-group ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.link-group li {
+    margin-bottom: 0.75rem;
+}
+
+.link-group a {
+    color: #e5d8af;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.link-group a:hover {
+    color: white;
+    transform: translateX(3px);
+}
+
+.link-group li a {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 0.25rem 0;
+}
+
+.footer-links svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+}
+
+@media (max-width: 768px) {
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem;
+        gap: 1.5rem;
+        align-items: center; 
+    }
+    
+    .copyright {
+        text-align: center; 
+        margin-bottom: 0;
+        width: 100%; 
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+    }
+    
+    .footer-content {
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .footer-links {
+        justify-content: center;
+        gap: 2rem;
+        flex-wrap: wrap;
+    }
+    
+    .link-group {
+        text-align: center;
+    }
+    
+    .link-group li a {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: center;
+    }
+    
+    .link-group {
+        width: 100%;
+    }
+    
+    .link-group ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .copyright {
+        text-align: center; 
+    }
+}

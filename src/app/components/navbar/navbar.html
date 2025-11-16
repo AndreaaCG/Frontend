@@ -1,0 +1,20 @@
+<nav class="navbar">
+  <div class="navbar-container">
+    <a class="navbar-logo">
+      <img src="logo.ico" alt="Logo" />
+    </a>
+    
+    <button class="menu-toggle" (click)="toggleMenu()">
+      <img src="logo.ico" alt="Menú" />
+    </button>
+    
+    <ul [class.open]="isOpen" class="navbar-menu">
+      <li><a routerLink="/inicio" (click)="closeMenu()"><img src="home.png" class="iconos"> <hr>Inicio</a></li>
+      <li><a routerLink="/perfil/1" (click)="closeMenu()"><img src="perfil.png" class="iconos"> <hr>Perfil</a></li>
+      <li><a routerLink="/horario" (click)="closeMenu()"><img src="horario.png" class="iconos"> <hr>Horario</a></li>
+      <li><a routerLink="/gestion" (click)="closeMenu()"><img src="calendario.png" class="iconos"> <hr>Gestión</a></li>
+      <li><a routerLink="/gamificacion" (click)="closeMenu()"><img src="beneficios.png" class="iconos"> <hr>Beneficios</a></li>
+      <li><a routerLink="/mensajeria" (click)="closeMenu()"><img src="mensajes.png" class="iconos"> <hr>Mensajes</a></li>      
+    </ul>
+  </div>
+</nav>
